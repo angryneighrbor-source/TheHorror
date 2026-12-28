@@ -1,0 +1,8 @@
+item.thehollow.raw_void.name=Осколок Пустоты
+item.thehollow.void_ingot.name=Слиток Пустоты
+item.thehollow.echo_crystal.name=Кристалл Эха
+item.thehollow.ritual_core.name=Ядро ритуала
+item.thehollow.seal_tablet.name=Печать Пустоты
+tile.thehollow.void_ore.name=Руда Пустоты
+tile.thehollow.echo_ore.name=Эхо-руда
+tile.thehollow.seal_pedestal.name=Каменный пьедестал

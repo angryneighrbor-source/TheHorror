@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["SSS", "SGS", " S "],
+  "key": {
+    "S": { "item": "minecraft:stonebrick" },
+    "G": { "item": "minecraft:gold_ingot" }
+  },
+  "result": { "item": "thehollow:seal_pedestal", "count": 1 }
+}

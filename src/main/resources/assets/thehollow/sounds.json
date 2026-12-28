@@ -1,0 +1,6 @@
+{
+  "whisper": { "category": "ambient", "sounds": [{ "name": "thehollow:whisper", "stream": false }] },
+  "knock": { "category": "ambient", "sounds": [{ "name": "thehollow:knock", "stream": false }] },
+  "scream": { "category": "ambient", "sounds": [{ "name": "thehollow:scream", "stream": false }] },
+  "seal": { "category": "blocks", "sounds": [{ "name": "thehollow:seal", "stream": false }] }
+}

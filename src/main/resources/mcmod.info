@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "thehollow",
+    "name": "The Hollow",
+    "description": "A slow-burning supernatural horror experience. Mine the deep ores, learn the seal ritual, and survive the thing in the fog.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["TheHollow"],
+    "credits": "Original procedural textures and audio",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

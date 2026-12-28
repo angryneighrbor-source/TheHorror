@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["DID", "INS", "DID"],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "I": { "item": "thehollow:void_ingot" },
+    "N": { "item": "thehollow:ritual_core" },
+    "S": { "item": "minecraft:nether_star" }
+  },
+  "result": { "item": "thehollow:seal_tablet", "count": 1 }
+}
